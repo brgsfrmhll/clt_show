@@ -1,0 +1,800 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Após quanto tempo o funcionário tem direito a férias?",
+    "opcoes": [
+      "6 meses",
+      "12 meses",
+      "18 meses",
+      "24 meses"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Básico",
+    "dificuldade": "Fácil",
+    "explicacao": "O direito às férias nasce após 12 meses de trabalho, que formam o chamado período aquisitivo. Depois desse período, a empresa deve conceder o descanso dentro do prazo legal."
+  },
+  {
+    "id": 2,
+    "pergunta": "Quantos dias de férias o funcionário tem direito?",
+    "opcoes": [
+      "15 dias",
+      "20 dias",
+      "30 dias",
+      "45 dias"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Básico",
+    "dificuldade": "Fácil",
+    "explicacao": "Em regra, o empregado tem direito a 30 dias de férias por período aquisitivo completo, desde que não haja redução por faltas injustificadas."
+  },
+  {
+    "id": 3,
+    "pergunta": "O funcionário pode vender parte das férias?",
+    "opcoes": [
+      "Não",
+      "Sim, até 10 dias",
+      "Sim, até 15 dias",
+      "Sim, qualquer quantidade"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Básico",
+    "dificuldade": "Fácil",
+    "explicacao": "Sim. A CLT permite converter 1/3 das férias em abono pecuniário, o que equivale a até 10 dias quando o período é de 30 dias."
+  },
+  {
+    "id": 4,
+    "pergunta": "O pagamento das férias deve ser feito quando?",
+    "opcoes": [
+      "Depois das férias",
+      "Durante as férias",
+      "Até 2 dias antes",
+      "Após 30 dias"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Básico",
+    "dificuldade": "Fácil",
+    "explicacao": "O pagamento das férias, junto com o adicional de 1/3, deve ser feito até 2 dias antes do início do período de descanso."
+  },
+  {
+    "id": 5,
+    "pergunta": "As férias podem ser divididas em quantos períodos?",
+    "opcoes": [
+      "2",
+      "3",
+      "4",
+      "Não pode dividir"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Intermediário",
+    "dificuldade": "Médio",
+    "explicacao": "Após a reforma trabalhista, as férias podem ser fracionadas em até 3 períodos, desde que sejam observados os limites mínimos previstos em lei."
+  },
+  {
+    "id": 6,
+    "pergunta": "Um dos períodos de férias deve ter no mínimo:",
+    "opcoes": [
+      "7 dias",
+      "10 dias",
+      "14 dias",
+      "20 dias"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Intermediário",
+    "dificuldade": "Médio",
+    "explicacao": "Quando as férias são divididas, pelo menos um dos períodos precisa ter no mínimo 14 dias corridos; os demais não podem ser inferiores a 5 dias."
+  },
+  {
+    "id": 7,
+    "pergunta": "O funcionário pode começar férias em dia de folga?",
+    "opcoes": [
+      "Sim",
+      "Não, não pode começar antes de feriado ou descanso semanal",
+      "Apenas com autorização",
+      "Só no domingo"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Intermediário",
+    "dificuldade": "Médio",
+    "explicacao": "Não pode iniciar férias nos 2 dias que antecedem feriado ou descanso semanal remunerado. A ideia é evitar que a empresa “coma” dias de descanso do empregado."
+  },
+  {
+    "id": 8,
+    "pergunta": "O adicional de férias corresponde a:",
+    "opcoes": [
+      "10% do salário",
+      "20% do salário",
+      "1/3 do salário",
+      "50% do salário"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Intermediário",
+    "dificuldade": "Médio",
+    "explicacao": "Além da remuneração normal das férias, a Constituição garante um adicional de 1/3 sobre esse valor."
+  },
+  {
+    "id": 9,
+    "pergunta": "Se a empresa não concede férias no prazo, ela deve:",
+    "opcoes": [
+      "Pagar multa simples",
+      "Dar advertência",
+      "Pagar em dobro",
+      "Suspender o funcionário"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Difícil",
+    "dificuldade": "Difícil",
+    "explicacao": "Se a empresa deixa passar o período concessivo sem dar férias ao empregado, ela continua obrigada a concedê-las e ainda deve pagar a remuneração em dobro."
+  },
+  {
+    "id": 10,
+    "pergunta": "O prazo máximo para conceder férias após o período aquisitivo é:",
+    "opcoes": [
+      "6 meses",
+      "12 meses",
+      "18 meses",
+      "24 meses"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Difícil",
+    "dificuldade": "Difícil",
+    "explicacao": "Depois que o empregado completa os 12 meses do período aquisitivo, a empresa tem mais 12 meses para conceder as férias. Esse é o período concessivo."
+  },
+  {
+    "id": 11,
+    "pergunta": "Férias podem ser acumuladas por mais de um período?",
+    "opcoes": [
+      "Sim",
+      "Não, não é permitido",
+      "Apenas com acordo",
+      "Só em cargos altos"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Difícil",
+    "dificuldade": "Difícil",
+    "explicacao": "Não é a situação regular. A empresa não deve acumular férias, porque cada período aquisitivo precisa ser concedido dentro do período concessivo correspondente."
+  },
+  {
+    "id": 12,
+    "pergunta": "Dois funcionários querem sair de férias no mesmo período. O que fazer?",
+    "opcoes": [
+      "Liberar os dois",
+      "Negar ambos",
+      "Avaliar necessidade da empresa e negociar",
+      "Sortear"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Situações reais",
+    "dificuldade": "Médio",
+    "explicacao": "A escolha do período de férias cabe ao empregador, que deve conciliar o direito do trabalhador com a necessidade do serviço e a continuidade da operação."
+  },
+  {
+    "id": 13,
+    "pergunta": "Um funcionário quer dividir férias em 3 períodos pequenos. É permitido?",
+    "opcoes": [
+      "Sim, de qualquer forma",
+      "Não",
+      "Sim, mas um período deve ter pelo menos 14 dias",
+      "Apenas com autorização judicial"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Situações reais",
+    "dificuldade": "Médio",
+    "explicacao": "Só é permitido se o fracionamento respeitar a lei: um período com pelo menos 14 dias corridos e os demais com no mínimo 5 dias cada."
+  },
+  {
+    "id": 14,
+    "pergunta": "Funcionário não quer tirar férias. O que acontece?",
+    "opcoes": [
+      "Ele pode escolher não tirar",
+      "A empresa é obrigada a conceder",
+      "Perde o direito",
+      "Pode acumular"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Situações reais",
+    "dificuldade": "Médio",
+    "explicacao": "As férias não são facultativas para a empresa. O descanso é um direito indisponível do empregado e um dever do empregador concedê-lo no prazo legal."
+  },
+  {
+    "id": 15,
+    "pergunta": "Funcionário vendeu 10 dias de férias. Quantos dias ele vai descansar?",
+    "opcoes": [
+      "10 dias",
+      "15 dias",
+      "20 dias",
+      "30 dias"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Situações reais",
+    "dificuldade": "Médio",
+    "explicacao": "Se vende 10 dias, o empregado converte 1/3 das férias em dinheiro e descansa os 20 dias restantes."
+  },
+  {
+    "id": 16,
+    "pergunta": "Funcionário pode iniciar férias em uma sexta-feira?",
+    "opcoes": [
+      "Sim",
+      "Não, se for antes do descanso semanal remunerado",
+      "Apenas com autorização",
+      "Só se trabalhar sábado"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "A sexta-feira em si não é proibida. O problema é quando o início ocorre nos 2 dias que antecedem feriado ou o descanso semanal remunerado, como sábado e domingo."
+  },
+  {
+    "id": 17,
+    "pergunta": "Funcionário trabalhou 12 meses e não tirou férias. Ele perde o direito?",
+    "opcoes": [
+      "Sim",
+      "Não, e a empresa deve pagar em dobro se passar do prazo",
+      "Depende da empresa",
+      "Pode negociar"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Não perde o direito. Ao contrário: a empresa continua obrigada a conceder as férias e, se ultrapassar o prazo legal, ainda poderá ter de pagá-las em dobro."
+  },
+  {
+    "id": 18,
+    "pergunta": "A empresa pode obrigar o funcionário a tirar férias?",
+    "opcoes": [
+      "Não",
+      "Sim, faz parte do poder do empregador",
+      "Apenas com sindicato",
+      "Só em casos especiais"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Sim. O período de férias é definido pelo empregador, desde que respeitados os requisitos legais e o prazo de comunicação."
+  },
+  {
+    "id": 19,
+    "pergunta": "Funcionário pode vender MAIS de 10 dias de férias se quiser?",
+    "opcoes": [
+      "Sim",
+      "Não, o limite legal é 1/3 (10 dias)",
+      "Só com autorização",
+      "Depende do contrato"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Não. A conversão em dinheiro está limitada a 1/3 do período de férias, ou seja, até 10 dias quando o período é de 30 dias."
+  },
+  {
+    "id": 20,
+    "pergunta": "O adicional de 1/3 das férias é pago sobre:",
+    "opcoes": [
+      "Apenas o salário base",
+      "Salário + adicionais habituais",
+      "Apenas bônus",
+      "Apenas horas extras"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "O adicional de 1/3 incide sobre a remuneração das férias e considera a remuneração que o empregado receberia normalmente, incluindo parcelas habituais quando cabíveis."
+  },
+  {
+    "id": 21,
+    "pergunta": "Férias podem começar em feriado?",
+    "opcoes": [
+      "Sim",
+      "Não, é proibido iniciar antes de feriado ou descanso semanal",
+      "Apenas com aviso",
+      "Só em empresas privadas"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Não. A CLT proíbe o início das férias nos 2 dias que antecedem feriado ou descanso semanal remunerado."
+  },
+  {
+    "id": 22,
+    "pergunta": "Funcionário pode “trocar” férias por dinheiro (não tirar nenhuma)?",
+    "opcoes": [
+      "Sim",
+      "Não, só pode vender até 1/3",
+      "Depende da empresa",
+      "Sim, com contrato"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Não. As férias têm finalidade de descanso e saúde do trabalhador. Por isso, só 1/3 pode ser convertido em dinheiro; o restante deve ser gozado."
+  },
+  {
+    "id": 23,
+    "pergunta": "Se o funcionário faltar muito, ele pode perder dias de férias?",
+    "opcoes": [
+      "Não",
+      "Sim, faltas injustificadas podem reduzir os dias de férias",
+      "Só com advertência",
+      "Apenas em casos graves"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Sim. As faltas injustificadas podem reduzir a quantidade de dias de férias, conforme a tabela prevista na CLT."
+  },
+  {
+    "id": 24,
+    "pergunta": "A empresa pode dividir férias sem o funcionário concordar?",
+    "opcoes": [
+      "Sim",
+      "Não, precisa de concordância do funcionário",
+      "Apenas RH decide",
+      "Depende do salário"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Não. O fracionamento em períodos depende de concordância do empregado, além do cumprimento dos limites mínimos legais."
+  },
+  {
+    "id": 25,
+    "pergunta": "Funcionário pode trabalhar durante as férias?",
+    "opcoes": [
+      "Sim",
+      "Não, férias são para descanso obrigatório",
+      "Apenas meio período",
+      "Só em home office"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Não é a regra. As férias existem para descanso. Manter trabalho durante esse período contraria a finalidade do instituto."
+  },
+  {
+    "id": 26,
+    "pergunta": "O pagamento das férias pode ser feito depois que elas começam?",
+    "opcoes": [
+      "Sim",
+      "Não, deve ser até 2 dias antes",
+      "Até 5 dias depois",
+      "Quando a empresa quiser"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Não. O pagamento precisa ocorrer antecipadamente, até 2 dias antes do início das férias."
+  },
+  {
+    "id": 27,
+    "pergunta": "Se o funcionário vender 10 dias e dividir o restante em 3 períodos, é válido?",
+    "opcoes": [
+      "Sim",
+      "Não",
+      "Sim, desde que respeite mínimo de 14 dias em um período",
+      "Só com autorização judicial"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "É válido desde que a parte efetivamente gozada respeite as regras do fracionamento, especialmente um período mínimo de 14 dias e os demais com ao menos 5 dias."
+  },
+  {
+    "id": 28,
+    "pergunta": "Um funcionário pode tirar férias mesmo estando de aviso prévio?",
+    "opcoes": [
+      "Sim",
+      "Não, em regra não se concede férias no aviso prévio",
+      "Apenas com acordo",
+      "Depende do cargo"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Em regra, não se concede férias no curso do aviso prévio, porque o contrato já está em fase de encerramento."
+  },
+  {
+    "id": 29,
+    "pergunta": "A empresa pode cancelar férias já marcadas?",
+    "opcoes": [
+      "Não",
+      "Sim, em casos excepcionais e justificados",
+      "Sempre pode",
+      "Só com sindicato"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Pode apenas em situações excepcionais e justificadas. Cancelar sem motivo relevante pode gerar prejuízos e responsabilidade para a empresa."
+  },
+  {
+    "id": 30,
+    "pergunta": "Férias coletivas eliminam o direito individual do funcionário?",
+    "opcoes": [
+      "Sim",
+      "Não, apenas antecipam ou ajustam o período aquisitivo",
+      "Depende do RH",
+      "Só em empresas grandes"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Pegadinhas",
+    "dificuldade": "Difícil",
+    "explicacao": "Não. As férias coletivas apenas ajustam ou antecipam o gozo, mas não extinguem o direito às férias do empregado."
+  },
+  {
+    "id": 31,
+    "pergunta": "Caso João (prazo vencido)\nJoão trabalha há 2 anos na empresa e nunca tirou férias. A empresa decidiu conceder agora os dois períodos acumulados.\nQual é a consequência correta?",
+    "opcoes": [
+      "João perde um período",
+      "A empresa paga férias simples",
+      "Um dos períodos deve ser pago em dobro",
+      "Nada acontece"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "Como a empresa deixou passar o período concessivo sem conceder as férias no momento devido, há atraso legal. Nessa hipótese, as férias vencidas devem ser pagas em dobro."
+  },
+  {
+    "id": 32,
+    "pergunta": "Caso Ana (divisão irregular)\nAna pediu para dividir suas férias em 3 períodos: 10 dias, 10 dias e 10 dias. A empresa aceitou.\nEssa decisão está:",
+    "opcoes": [
+      "Correta",
+      "Errada, pois um período deve ter pelo menos 14 dias",
+      "Errada, pois não pode dividir",
+      "Correta apenas com sindicato"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "A divisão está irregular porque, no fracionamento em 3 períodos, um deles precisa ter pelo menos 14 dias corridos. Três períodos de 10 dias não atendem a exigência legal."
+  },
+  {
+    "id": 33,
+    "pergunta": "Caso Carlos (início incorreto)\nCarlos começou suas férias em uma sexta-feira, sendo que o sábado e domingo eram seu descanso semanal.\nEssa situação está:",
+    "opcoes": [
+      "Correta",
+      "Errada, pois não pode iniciar antes do descanso semanal",
+      "Permitida com acordo",
+      "Só é errada em feriados"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "Está errada porque as férias não podem começar nos 2 dias que antecedem o descanso semanal remunerado. Nesse caso, sexta antecede diretamente o fim de semana de descanso."
+  },
+  {
+    "id": 34,
+    "pergunta": "Caso Mariana (venda total)\nMariana pediu para vender todos os 30 dias de férias, pois precisava de dinheiro. A empresa aceitou.\nIsso é:",
+    "opcoes": [
+      "Correto",
+      "Errado, pois só pode vender até 1/3 (10 dias)",
+      "Permitido com contrato",
+      "Opcional"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "É incorreto porque a lei só permite vender até 1/3 das férias. O restante deve ser usufruído como descanso."
+  },
+  {
+    "id": 35,
+    "pergunta": "Caso Pedro (férias no prazo)\nPedro completou 12 meses de trabalho, mas a empresa só concedeu férias depois de 14 meses.\nO que ocorre?",
+    "opcoes": [
+      "Nada",
+      "Situação normal",
+      "A empresa deverá pagar em dobro se ultrapassar o prazo legal completo",
+      "Pedro perde o direito"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "Nada de irregular ocorre aí. Depois de completar 12 meses de trabalho, a empresa ainda tem 12 meses para conceder as férias; conceder após 14 meses de contrato ainda está dentro do período concessivo."
+  },
+  {
+    "id": 36,
+    "pergunta": "Caso Juliana (pagamento atrasado)\nJuliana entrou de férias, mas o pagamento foi feito apenas depois que ela já estava descansando.\nIsso está:",
+    "opcoes": [
+      "Correto",
+      "Errado, pois o pagamento deve ser feito até 2 dias antes",
+      "Permitido",
+      "Opcional"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "Está errado porque o pagamento das férias deve ser antecipado, até 2 dias antes do início do descanso."
+  },
+  {
+    "id": 37,
+    "pergunta": "Caso Rafael (férias e trabalho)\nDurante suas férias, Rafael continuou ajudando a empresa remotamente.\nEssa prática é:",
+    "opcoes": [
+      "Correta",
+      "Errada, pois férias são para descanso obrigatório",
+      "Permitida em home office",
+      "Opcional"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "É inadequada porque as férias existem para garantir descanso efetivo ao empregado. Manter trabalho durante esse período esvazia a finalidade do instituto."
+  },
+  {
+    "id": 38,
+    "pergunta": "Caso Beatriz (recusa de férias)\nBeatriz não queria tirar férias naquele momento, mas a empresa determinou que ela deveria sair.\nIsso é:",
+    "opcoes": [
+      "Errado",
+      "Correto, pois a empresa decide o período de férias",
+      "Opcional",
+      "Só com sindicato"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "Está correto, porque a definição do período de férias cabe ao empregador, desde que sejam observadas as regras legais."
+  },
+  {
+    "id": 39,
+    "pergunta": "Caso Lucas (faltas frequentes)\nLucas teve várias faltas injustificadas durante o período aquisitivo.\nQual impacto isso pode ter?",
+    "opcoes": [
+      "Nenhum",
+      "Pode reduzir os dias de férias",
+      "Ele perde todas as férias",
+      "Apenas advertência"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "As faltas injustificadas podem reduzir o número de dias de férias a que o empregado terá direito, conforme a quantidade de ausências."
+  },
+  {
+    "id": 40,
+    "pergunta": "Caso Fernanda (conflito de férias)\nDuas funcionárias do mesmo setor pediram férias no mesmo período, mas isso prejudicaria a operação.\nO RH deve:",
+    "opcoes": [
+      "Liberar ambas",
+      "Negar ambas",
+      "Avaliar necessidade da empresa e decidir",
+      "Sortear"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "O RH deve avaliar a necessidade da empresa e organizar o período de forma compatível com a operação, pois a definição das férias é prerrogativa do empregador."
+  },
+  {
+    "id": 41,
+    "pergunta": "Caso André (divisão sem consentimento)\nA empresa decidiu dividir as férias de André em três períodos, sem consultá-lo.\nIsso é:",
+    "opcoes": [
+      "Correto",
+      "Errado, pois precisa da concordância do funcionário",
+      "Permitido pelo RH",
+      "Opcional"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "Está errado porque o fracionamento das férias depende de concordância do empregado."
+  },
+  {
+    "id": 42,
+    "pergunta": "Caso Patrícia (férias coletivas)\nA empresa concedeu férias coletivas, mesmo para funcionários que ainda não completaram 12 meses.\nEssa prática é:",
+    "opcoes": [
+      "Errada",
+      "Correta, com ajuste proporcional depois",
+      "Proibida",
+      "Só para empresas grandes"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Casos práticos",
+    "dificuldade": "Difícil",
+    "explicacao": "É permitida. Nas férias coletivas, empregados com menos de 12 meses podem participar, e o período aquisitivo é ajustado proporcionalmente depois."
+  },
+  {
+    "id": 43,
+    "pergunta": "Caso Daniela (decisão do período)\nDaniela quer tirar férias em dezembro, mas a empresa define outro período por necessidade interna.\nQual a alternativa correta?",
+    "opcoes": [
+      "A funcionária escolhe sempre",
+      "A empresa decide o período de férias",
+      "Deve ser sorteado",
+      "O sindicato decide"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "A vontade do empregado pode ser considerada, mas a decisão final sobre o período de férias é do empregador, conforme a necessidade do serviço."
+  },
+  {
+    "id": 44,
+    "pergunta": "Caso Marcelo (antecipação)\nMarcelo ainda não completou 12 meses de trabalho, mas a empresa quer conceder férias.\nIsso é:",
+    "opcoes": [
+      "Proibido",
+      "Permitido apenas em férias coletivas ou acordo específico",
+      "Sempre permitido",
+      "Só após 6 meses"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "Em regra, férias individuais exigem período aquisitivo completo. A antecipação costuma ocorrer em hipóteses como férias coletivas ou por negociação específica compatível com a regra aplicável."
+  },
+  {
+    "id": 45,
+    "pergunta": "Caso Bianca (aviso de férias)\nBianca foi avisada das férias apenas 10 dias antes.\nEssa situação está:",
+    "opcoes": [
+      "Correta",
+      "Errada, pois o aviso deve ser com 30 dias de antecedência",
+      "Permitida",
+      "Opcional"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "Está errada porque o aviso de férias deve ser comunicado com antecedência mínima de 30 dias."
+  },
+  {
+    "id": 46,
+    "pergunta": "Caso Gustavo (mudança de férias)\nA empresa alterou as férias de Gustavo já marcadas, sem justificativa.\nIsso é:",
+    "opcoes": [
+      "Correto",
+      "Errado, pois só pode alterar em casos excepcionais",
+      "Permitido sempre",
+      "Opcional"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "É irregular, porque alterações unilaterais sem justificativa relevante violam a previsibilidade do descanso e podem gerar prejuízos ao empregado."
+  },
+  {
+    "id": 47,
+    "pergunta": "Caso Larissa (férias e doença)\nLarissa ficou doente durante as férias e apresentou atestado médico.\nO que acontece?",
+    "opcoes": [
+      "As férias continuam normalmente",
+      "As férias podem ser interrompidas e remarcadas",
+      "Ela perde os dias",
+      "Nada muda"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "Nesta lógica do jogo, considera-se que a situação pode justificar interrupção e remarcação. Em cenário real, esse ponto exige cuidado e análise jurídica mais fina conforme o caso concreto."
+  },
+  {
+    "id": 48,
+    "pergunta": "Caso Henrique (início irregular)\nHenrique iniciou férias dois dias antes de um feriado.\nEssa situação está:",
+    "opcoes": [
+      "Correta",
+      "Errada, pois não pode iniciar próximo a feriado ou descanso semanal",
+      "Permitida",
+      "Opcional"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "Está errada porque a lei veda o início das férias nos 2 dias que antecedem feriado ou descanso semanal remunerado."
+  },
+  {
+    "id": 49,
+    "pergunta": "Caso Vanessa (dois empregos)\nVanessa trabalha em duas empresas diferentes.\nSobre férias:",
+    "opcoes": [
+      "Deve tirar nas duas ao mesmo tempo",
+      "Pode tirar em períodos diferentes em cada empresa",
+      "É proibido",
+      "Depende do governo"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "Cada vínculo empregatício é autônomo. Por isso, as férias podem ser concedidas em períodos diferentes em cada empresa."
+  },
+  {
+    "id": 50,
+    "pergunta": "Caso Felipe (férias vencidas)\nFelipe não tirou férias dentro do período legal por decisão da empresa.\nQual o impacto?",
+    "opcoes": [
+      "Nenhum",
+      "Ele perde o direito",
+      "A empresa deve pagar em dobro",
+      "Apenas advertência"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "Quando a empresa deixa vencer o período concessivo, passa a ter de pagar as férias em dobro."
+  },
+  {
+    "id": 51,
+    "pergunta": "Caso Aline (recusa do funcionário)\nAline recusou sair de férias quando a empresa determinou.\nO que pode acontecer?",
+    "opcoes": [
+      "Nada",
+      "A empresa deve aceitar",
+      "Pode sofrer penalidade, pois a empresa tem o direito de conceder férias",
+      "Vai para sindicato"
+    ],
+    "correta": "C",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "Como a empresa tem o dever e o poder de conceder férias, a recusa injustificada do empregado pode gerar consequências disciplinares."
+  },
+  {
+    "id": 52,
+    "pergunta": "Caso Roberto (parcelamento)\nRoberto quer dividir suas férias, mas não concorda com a forma proposta pela empresa.\nQual é a regra?",
+    "opcoes": [
+      "A empresa decide sozinha",
+      "Precisa de acordo entre empresa e funcionário",
+      "O funcionário decide sozinho",
+      "O RH decide"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "O parcelamento das férias depende de acordo entre empresa e empregado; não pode ser imposto de forma unilateral."
+  },
+  {
+    "id": 53,
+    "pergunta": "Caso Patrícia (tempo mínimo)\nPatrícia quer tirar férias em períodos muito curtos (ex: 5 dias cada).\nIsso é:",
+    "opcoes": [
+      "Permitido",
+      "Errado, pois há limite mínimo de dias por período",
+      "Opcional",
+      "Depende do salário"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "Está errado porque, no fracionamento, um dos períodos precisa ter no mínimo 14 dias corridos; não basta dividir tudo em blocos muito curtos."
+  },
+  {
+    "id": 54,
+    "pergunta": "Caso Diego (pagamento correto)\nDiego recebeu o pagamento das férias dentro do prazo, mas sem o adicional de 1/3.\nEssa situação está:",
+    "opcoes": [
+      "Correta",
+      "Errada, pois o adicional é obrigatório",
+      "Opcional",
+      "Permitida"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "Está errada porque o adicional constitucional de 1/3 integra obrigatoriamente o pagamento das férias."
+  },
+  {
+    "id": 55,
+    "pergunta": "Caso Sofia (férias coletivas)\nA empresa entrou em férias coletivas e incluiu todos os funcionários.\nIsso é:",
+    "opcoes": [
+      "Proibido",
+      "Permitido, desde que siga regras legais",
+      "Opcional",
+      "Apenas para grandes empresas"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "É permitido, desde que a empresa observe as formalidades legais aplicáveis às férias coletivas."
+  },
+  {
+    "id": 56,
+    "pergunta": "Caso Bruno (troca de férias por dinheiro)\nBruno quer transformar todos os dias de férias em dinheiro.\nIsso é:",
+    "opcoes": [
+      "Permitido",
+      "Errado, pois só pode vender até 1/3",
+      "Opcional",
+      "Depende do RH"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "É vedado porque só até 1/3 das férias pode ser convertido em abono pecuniário."
+  },
+  {
+    "id": 57,
+    "pergunta": "Caso Camila (descanso obrigatório)\nCamila decidiu trabalhar durante suas férias para ganhar mais dinheiro.\nIsso é:",
+    "opcoes": [
+      "Correto",
+      "Errado, pois férias são para descanso obrigatório",
+      "Permitido",
+      "Opcional"
+    ],
+    "correta": "B",
+    "categoria": "Férias - Avançado",
+    "dificuldade": "Avançado",
+    "explicacao": "Está errado porque as férias têm natureza de descanso obrigatório e não devem ser substituídas por trabalho contínuo."
+  }
+]
